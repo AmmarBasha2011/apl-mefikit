@@ -2,7 +2,7 @@
   "name": "mefikit",
   "package": "mefikit",
   "version": "1.0.0",
-  "title": "مكتبة mefikit — مكتبة mefikit للغة APL للغة APL",
+  "title": "مكتبة mefikit للغة APL",
   "description": "مكتبة mefikit للغة APL. كلمات عربية للغة APL تلف حزمة mefikit.",
   "entry": "mefikit_funcs.py",
   "license": "PSF-2.0",
