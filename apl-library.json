@@ -1,20 +1,20 @@
 {
-  "name": "mefikit",
-  "package": "mefikit",
-  "version": "1.0.0",
-  "title": "مكتبة mefikit للغة APL",
-  "description": "مكتبة mefikit للغة APL. كلمات عربية للغة APL تلف حزمة mefikit.",
-  "entry": "mefikit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mefikit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mefikit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mefikit"
+ "name": "mefikit",
+ "package": "mefikit",
+ "version": "1.0.0",
+ "title": "مكتبة mefikit للغة APL",
+ "description": "معالجة الشبكات غير المهيكلة والحقول بأسماء عربية: الشبكات ثنائية وثلاثية الأبعاد.",
+ "entry": "mefikit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mefikit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mefikit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mefikit"
 }
